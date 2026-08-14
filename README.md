@@ -1,8 +1,3 @@
-<!-- ===================================================================== -->
-<!-- GitHub PROFILE README — shows on github.com/YL-Raj                     -->
-<!-- Put this in a repo named exactly  YL-Raj/YL-Raj , file  README.md      -->
-<!-- See GITHUB_SETUP.md to publish it.                                     -->
-<!-- ===================================================================== -->
 
 <h1 align="center">Likhith Raj Yesala</h1>
 
